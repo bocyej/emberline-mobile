@@ -8,6 +8,8 @@ move into your village, where you build, upgrade and defend it, and keep the gre
 
 Current version: **3.8.0** (see [CHANGELOG.md](CHANGELOG.md))
 
+Fully created with Claude Code (assets, engine, etc) to test its capabilities and limitations. Inspired by ads but added tons of mini games.
+
 <p>
   <img src="docs/screenshots/01-village.png" width="240" alt="The village with its great hearth and happy villagers">
   <img src="docs/screenshots/02-run.png" width="240" alt="A run: leading a line of villagers to the campfire">
